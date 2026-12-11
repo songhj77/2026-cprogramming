@@ -167,6 +167,7 @@ while (1) {
 이 코드는 전체 게임의 진행 순서를 결정하는 부분이다. 먼저 사용자가 숫자를 선택하고 빙고 개수를 확인한 다음, 컴퓨터가 숫자를 선택하고 빙고 개수를 확인한다. 어느 한쪽이 승리 조건을 만족하면 break문을 통해 반복문을 종료하도록 하였다.
 
 ![실행 화면]
+
 <img width="422" height="687" alt="스크린샷 2026-12-01 153651" src="https://github.com/user-attachments/assets/30aef69e-76cd-49c6-a5bb-1413304a9eec" />
 <img width="272" height="549" alt="스크린샷 2026-12-01 153635" src="https://github.com/user-attachments/assets/4b8a9676-4549-4dc1-9c09-9eed9cf073d9" />
 <img width="430" height="721" alt="스크린샷 2026-12-01 153659" src="https://github.com/user-attachments/assets/9e6d374d-ddbb-4f94-9a96-09ca11024c95" />
