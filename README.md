@@ -169,7 +169,9 @@ while (1) {
 ![실행 화면]
 
 <img width="422" height="687" alt="스크린샷 2026-12-01 153651" src="https://github.com/user-attachments/assets/30aef69e-76cd-49c6-a5bb-1413304a9eec" />
+
 <img width="272" height="549" alt="스크린샷 2026-12-01 153635" src="https://github.com/user-attachments/assets/4b8a9676-4549-4dc1-9c09-9eed9cf073d9" />
+
 <img width="430" height="721" alt="스크린샷 2026-12-01 153659" src="https://github.com/user-attachments/assets/9e6d374d-ddbb-4f94-9a96-09ca11024c95" />
 
 ## 6. 결과 분석 및 토의
@@ -180,6 +182,7 @@ while (1) {
 
 ## 8. 참고 문헌
 [1]다카하시 마나, "그림으로 배우는 Cprogramming", 영진닷컴, 2026. 12. 9
+
 [2]ChatGPT, 셔플 알고리즘 개념 질문, 2026. 12. 9
 
 ## 별첨. 소스코드
